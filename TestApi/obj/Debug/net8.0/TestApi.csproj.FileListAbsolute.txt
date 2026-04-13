@@ -34,3 +34,4 @@ C:\test\TestApi\TestApi\obj\Debug\net8.0\refint\TestApi.dll
 C:\test\TestApi\TestApi\obj\Debug\net8.0\TestApi.pdb
 C:\test\TestApi\TestApi\obj\Debug\net8.0\TestApi.genruntimeconfig.cache
 C:\test\TestApi\TestApi\obj\Debug\net8.0\ref\TestApi.dll
+C:\test\testapi\TestApi\obj\Debug\net8.0\TestApi.sourcelink.json

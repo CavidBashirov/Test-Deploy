@@ -1,15 +1,15 @@
 {
   "format": 1,
   "restore": {
-    "C:\\test\\TestApi\\TestApi\\TestApi.csproj": {}
+    "C:\\test\\testapi\\TestApi\\TestApi.csproj": {}
   },
   "projects": {
-    "C:\\test\\TestApi\\TestApi\\TestApi.csproj": {
+    "C:\\test\\testapi\\TestApi\\TestApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\test\\TestApi\\TestApi\\TestApi.csproj",
+        "projectUniqueName": "C:\\test\\testapi\\TestApi\\TestApi.csproj",
         "projectName": "TestApi",
-        "projectPath": "C:\\test\\TestApi\\TestApi\\TestApi.csproj",
+        "projectPath": "C:\\test\\testapi\\TestApi\\TestApi.csproj",
         "packagesPath": "C:\\Users\\Cavid\\.nuget\\packages\\",
         "outputPath": "C:\\test\\TestApi\\TestApi\\obj\\",
         "projectStyle": "PackageReference",
